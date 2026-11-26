@@ -87,7 +87,7 @@ framework
 
 <!--lint ignore awesome-list-item-->
 
-* [Source Code](https://github.com/litestar-org/litestar) ⭐ 8,572 | 🐛 363 | 🌐 Python | 📅 2026-11-24 is hosted on GitHub.
+* [Source Code](https://github.com/litestar-org/litestar) ⭐ 8,573 | 🐛 363 | 🌐 Python | 📅 2026-11-25 is hosted on GitHub.
 * [Documentation](https://docs.litestar.dev/) includes comprehensive API reference docs as well as usage guides.
 * [Tutorial](https://docs.litestar.dev/latest/tutorials/) on Litestar, for people that are new to Litestar.
 * Connect with the Litestar community on [Discord](https://discord.com/invite/X3FJqy8d2j), [Twitter](https://x.com/LitestarAPI), and [Reddit](https://www.reddit.com/r/litestarapi).
@@ -97,8 +97,8 @@ framework
 
 #### Internal Utils
 
-* [`polyfactory`](https://github.com/litestar-org/polyfactory) ⭐ 1,522 | 🐛 85 | 🌐 Python | 📅 2026-11-19 - Simple and powerful factories for mock data generation.
-* [`advanced-alchemy`](https://github.com/litestar-org/advanced-alchemy) ⭐ 821 | 🐛 21 | 🌐 Python | 📅 2026-11-21 - A carefully crafted, thoroughly tested, optimized companion library for SQLAlchemy with first-party Litestar integration.
+* [`polyfactory`](https://github.com/litestar-org/polyfactory) ⭐ 1,523 | 🐛 85 | 🌐 Python | 📅 2026-11-19 - Simple and powerful factories for mock data generation.
+* [`advanced-alchemy`](https://github.com/litestar-org/advanced-alchemy) ⭐ 822 | 🐛 18 | 🌐 Python | 📅 2026-11-25 - A carefully crafted, thoroughly tested, optimized companion library for SQLAlchemy with first-party Litestar integration.
 * [`sqlspec`](https://github.com/litestar-org/sqlspec) ⭐ 110 | 🐛 4 | 🌐 Python | 📅 2026-11-22 - A query mapper for Python with first-party adapters for Litestar, FastAPI, Flask, and Starlette.
 * [`pytest-databases`](https://github.com/litestar-org/pytest-databases) ⭐ 62 | 🐛 7 | 🌐 Python | 📅 2026-11-13 - Reusable database fixtures for any and all databases.
 * [`fast-query-parsers`](https://github.com/litestar-org/fast-query-parsers) ⭐ 50 | 🐛 5 | 🌐 Rust | 📅 2026-11-02 - Ultra-fast query string and url-encoded form-data parsers.
@@ -133,13 +133,13 @@ that you would normally find as third-party extensions in other frameworks.
 
 ### General
 
-* [`dishka`](https://github.com/reagento/dishka) ⭐ 1,309 | 🐛 66 | 🌐 Python | 📅 2026-11-11 - Cute DI framework with agreeable API and everything you need, including [Litestar integration](https://dishka.readthedocs.io/en/stable/integrations/index.html).
+* [`dishka`](https://github.com/reagento/dishka) ⭐ 1,310 | 🐛 66 | 🌐 Python | 📅 2026-11-11 - Cute DI framework with agreeable API and everything you need, including [Litestar integration](https://dishka.readthedocs.io/en/stable/integrations/index.html).
 * [`modern-di`](https://github.com/modern-python/modern-di) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-11-13 - Dependency injection framework with IoC container and scopes, including [Litestar integration](https://github.com/modern-python/modern-di-litestar) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-21.
-* [`litestar-granian`](https://github.com/cofin/litestar-granian) ⭐ 46 | 🐛 3 | 🌐 Python | 📅 2026-11-24 - A plugin for the [Granian](https://github.com/emmett-framework/granian) ⭐ 5,800 | 🐛 53 | 🌐 Rust | 📅 2026-11-20 HTTP server, written in Rust.<sup>\*</sup>
-* [`litestar-saq`](https://github.com/litestar-org/litestar-saq) ⭐ 35 | 🐛 13 | 🌐 Python | 📅 2026-10-26 - A plugin for the [SAQ job queuing framework](https://github.com/tobymao/saq) ⭐ 902 | 🐛 0 | 🌐 Python | 📅 2026-11-20.<sup>\*</sup>
+* [`litestar-granian`](https://github.com/cofin/litestar-granian) ⭐ 45 | 🐛 3 | 🌐 Python | 📅 2026-11-24 - A plugin for the [Granian](https://github.com/emmett-framework/granian) ⭐ 5,799 | 🐛 53 | 🌐 Rust | 📅 2026-11-20 HTTP server, written in Rust.<sup>\*</sup>
+* [`litestar-saq`](https://github.com/litestar-org/litestar-saq) ⭐ 35 | 🐛 13 | 🌐 Python | 📅 2026-10-26 - A plugin for the [SAQ job queuing framework](https://github.com/tobymao/saq) ⭐ 903 | 🐛 0 | 🌐 Python | 📅 2026-11-20.<sup>\*</sup>
 * [`litestar-taskiq`](https://github.com/taskiq-python/taskiq-litestar) ⭐ 19 | 🐛 1 | 🌐 Python | 📅 2026-04-25 - [Taskiq](https://taskiq-python.github.io/) integration for Litestar.
 * [`litestar-mcp`](https://github.com/cofin/litestar-mcp) ⭐ 13 | 🐛 1 | 🌐 Python | 📅 2026-11-23 - A plugin exposing route handlers as Model Context Protocol (MCP) tools and resources for AI agents.<sup>\*</sup>
-* [`litestar-svcs`](https://github.com/vkcku/litestar-svcs) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2023-11-30 - A plugin for the [SVCS](https://github.com/hynek/svcs) ⭐ 422 | 🐛 2 | 🌐 Python | 📅 2026-11-17 service locater/dependency injection library.<sup>\*</sup>
+* [`litestar-svcs`](https://github.com/vkcku/litestar-svcs) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2023-11-30 - A plugin for the [SVCS](https://github.com/hynek/svcs) ⭐ 422 | 🐛 2 | 🌐 Python | 📅 2026-11-25 service locater/dependency injection library.<sup>\*</sup>
 * [`litestar-socketify`](https://github.com/cofin/litestar-socketify) ⭐ 11 | 🐛 1 | 🌐 Makefile | 📅 2023-10-08 - A plugin for the [Socketify](https://github.com/cirospaciari/socketify.py) ⭐ 1,713 | 🐛 51 | 🌐 Python | 📅 2026-08-17 HTTP server.<sup>\*</sup>
 * [`litestar-saq-htmx`](https://github.com/euri10/litestar_saq_htmx) ⚠️ Archived - Proof of concept using SAQ, Litestar, HTMX, and Server-Sent events for a simple SAQ job monitor.
 * [`litestar-MQTT`](https://github.com/Alurith/litestar-mqtt) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2023-08-31 - A plugin for the MQTT protocol.
@@ -184,7 +184,7 @@ that you would normally find as third-party extensions in other frameworks.
 
 ### Other
 
-* [`interlock-cb`](https://github.com/bagowix/interlock) ⭐ 69 | 🐛 5 | 🌐 Python | 📅 2026-11-16 - A modern circuit breaker for Python with sync and async support and a [Litestar integration](https://github.com/bagowix/interlock/blob/main/docs/integrations/litestar.md) ⭐ 69 | 🐛 5 | 🌐 Python | 📅 2026-11-16.
+* [`interlock-cb`](https://github.com/bagowix/interlock) ⭐ 68 | 🐛 5 | 🌐 Python | 📅 2026-11-16 - A modern circuit breaker for Python with sync and async support and a [Litestar integration](https://github.com/bagowix/interlock/blob/main/docs/integrations/litestar.md) ⭐ 68 | 🐛 5 | 🌐 Python | 📅 2026-11-16.
 
 #### Developer Tools
 
@@ -198,7 +198,7 @@ that you would normally find as third-party extensions in other frameworks.
 
 #### Utils
 
-* [`imgproxykit`](https://github.com/wemake-services/imgproxykit) ⭐ 20 | 🐛 8 | 🌐 Python | 📅 2026-11-25 - A typed Python toolkit for building imgproxy URLs with a Litestar plugin for client injection.<sup>\*</sup>
+* [`imgproxykit`](https://github.com/wemake-services/imgproxykit) ⭐ 20 | 🐛 8 | 🌐 Python | 📅 2026-11-26 - A typed Python toolkit for building imgproxy URLs with a Litestar plugin for client injection.<sup>\*</sup>
 
 </details>
 
@@ -262,7 +262,7 @@ that you would normally find as third-party extensions in other frameworks.
 
 ##### Frameworks
 
-* [Chalice](https://github.com/aws/chalice) ⭐ 11,063 | 🐛 500 | 🌐 Python | 📅 2026-11-11 - Python Serverless Microframework for AWS.
+* [Chalice](https://github.com/aws/chalice) ⭐ 11,062 | 🐛 500 | 🌐 Python | 📅 2026-11-11 - Python Serverless Microframework for AWS.
 * [Mangum](https://mangum.io/) - Adapter for running ASGI applications with AWS Lambda and API Gateway.
 * [Vercel](https://vercel.com/) - Serverless Functions and Hosting.
 
@@ -289,10 +289,10 @@ that you would normally find as third-party extensions in other frameworks.
 
 <!--lint ignore awesome-list-item-->
 
-* [Litestar Fullstack with Vite, VueJS, Redis, PostgreSQL, and more](https://github.com/litestar-org/litestar-fullstack) ⭐ 625 | 🐛 12 | 🌐 Python | 📅 2026-10-10 - Made by [@cofin](https://github.com/cofin/).
+* [Litestar Fullstack with Vite, VueJS, Redis, PostgreSQL, and more](https://github.com/litestar-org/litestar-fullstack) ⭐ 625 | 🐛 8 | 🌐 Python | 📅 2026-11-25 - Made by [@cofin](https://github.com/cofin/).
 * [Litestar Fullstack with Inertia.js](https://github.com/litestar-org/litestar-fullstack-inertia) ⭐ 43 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-14 - A fully-functional reference application using Litestar, Inertia.js, and Advanced Alchemy.
 * [Litestar + SQLAlchemy 2 + PostgreSQL Template](https://github.com/modern-python/litestar-sqlalchemy-template) ⭐ 35 | 🐛 2 | 🌐 Python | 📅 2026-11-11 - Dockerized starter with dependency injection and Alembic. Made by [@modern-python](https://github.com/modern-python).
-* [Clean Architecture Litestar Project Template](https://github.com/Peopl3s/clean-architecture-litestar-project-template) ⭐ 28 | 🐛 47 | 🌐 Python | 📅 2026-11-24
+* [Clean Architecture Litestar Project Template](https://github.com/Peopl3s/clean-architecture-litestar-project-template) ⭐ 28 | 🐛 47 | 🌐 Python | 📅 2026-11-25
 * [Litestar Hello World](https://github.com/litestar-org/litestar-hello-world) ⭐ 18 | 🐛 6 | 🌐 Makefile | 📅 2026-07-28 - A minimal implementation of a Litestar application.
 * [Basic Litestar App](https://github.com/JacobCoffee/litestar-template) ⭐ 8 | 🐛 2 | 🌐 CSS | 📅 2024-10-10 - Basic Litestar app with TailwindCSS.
 * [Example Litestar Service](https://github.com/andy-takker/example-litestar-service) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-06-10 - Production-ready Litestar service template with clean architecture, dishka DI, JWT auth with RBAC, NATS via FastStream, and observability.
@@ -318,4 +318,4 @@ that you would normally find as third-party extensions in other frameworks.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
